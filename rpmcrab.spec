@@ -7,7 +7,7 @@
 %global         tag           v%{version}
 
 Name:           rpmcrab
-Version:        0.4.4
+Version:        0.4.5
 Release:        1%{?dist}
 Summary:        Drop-in replacement for rpmlint, rewritten in Rust
 License:        GPL-2.0-or-later AND LGPL-2.0-or-later AND MPL-2.0 AND MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND BSL-1.0 AND bzip2-1.0.6 AND Unicode-3.0 AND Zlib
@@ -79,6 +79,19 @@ install -Dpm0644 crates/%{name}/completions/%{name}.fish \
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Fri Dec 04 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.5-1
+- chore(release): bump to 0.4.5 for post-release development
+- distro-configs: record txnupd-maintenance-tools as present in Factory
+- sync-upstream-whitelists: leave blocklisted stanzas alone in both directions
+- ci(dependency-review): replace deprecated deny-licenses with allow-licenses
+- Derive the librpm build variables from pkg-config, and correct the build prerequisites docs
+- build(deps): bump the actions-minor-patch group with 2 updates
+- config: move the exit-code mapping out of the core loader; document exit 1
+- build(deps): bump awalsh128/cache-apt-pkgs-action to 2.0.0 and drop execute_install_scripts
+- build(deps): bump the cargo-minor-patch group across 1 directory with 5 updates
+- docs: file non-blocking follow-ups as GitHub issues
+- ... (see upstream for full release notes)
+
 * Sat Nov 28 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.4-1
 - ci(release): run the release on ubuntu-26.04, rebuild the baseline from source
 
