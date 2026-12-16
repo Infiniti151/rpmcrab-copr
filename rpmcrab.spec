@@ -7,7 +7,7 @@
 %global         tag           v%{version}
 
 Name:           rpmcrab
-Version:        0.4.5
+Version:        0.4.6
 Release:        1%{?dist}
 Summary:        Drop-in replacement for rpmlint, rewritten in Rust
 License:        GPL-2.0-or-later AND LGPL-2.0-or-later AND MPL-2.0 AND MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND BSL-1.0 AND bzip2-1.0.6 AND Unicode-3.0 AND Zlib
@@ -79,6 +79,19 @@ install -Dpm0644 crates/%{name}/completions/%{name}.fish \
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Wed Dec 16 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.6-1
+- chore(release): bump to 0.4.6 for post-release development
+- fix(SpecCheck): manual-strip nested-case state, esac) and esac in $() (#1699)
+- fix(SpecCheck): case-pattern ) inside a command substitution must not pop its kind (#1702)
+- core: encode digests with the hex crate instead of a hand-rolled encoder
+- python: use pep440_rs for PEP 440 parsing and comparison
+- PythonCheck: count extra-gated requirements as declared for python-leftover-require
+- fix(SpecCheck): track a second case in one statement (#1704)
+- ci: lint with clippy -D warnings on macOS too
+- refactor(checks): share one file-kind classifier, script dispatch, and devel/lib keywords
+- refactor(checks): move polyglot/template predicates into shared, pin bare ELF
+- ... (see upstream for full release notes)
+
 * Fri Dec 04 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.5-1
 - chore(release): bump to 0.4.5 for post-release development
 - distro-configs: record txnupd-maintenance-tools as present in Factory
