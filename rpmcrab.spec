@@ -7,7 +7,7 @@
 %global         tag           v%{version}
 
 Name:           rpmcrab
-Version:        0.4.6
+Version:        0.4.7
 Release:        1%{?dist}
 Summary:        Drop-in replacement for rpmlint, rewritten in Rust
 License:        GPL-2.0-or-later AND LGPL-2.0-or-later AND MPL-2.0 AND MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND BSL-1.0 AND bzip2-1.0.6 AND Unicode-3.0 AND Zlib
@@ -79,6 +79,19 @@ install -Dpm0644 crates/%{name}/completions/%{name}.fish \
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Sat Dec 19 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.7-1
+- chore(release): bump to 0.4.7 for post-release development
+- fix(config): appended suppressions carry named exits
+- refactor(core): replace hand-rolled URL/date/version parsing
+- ci(release): fail instead of shipping unsigned when GPG secret absent
+- chore: point repository metadata at geckonia/rpmcrab
+- ci(release): publish crates via trusted publishing
+- fix(core): report sub-checks skipped for absent tools/dictionary
+- build(workspace): switch to resolver 3, keep MSRV floor
+- fix(python): validity follow-ups from the #1750 review rounds
+- docs: drop current-release version literals from README and DESIGN
+- ... (see upstream for full release notes)
+
 * Wed Dec 16 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.6-1
 - chore(release): bump to 0.4.6 for post-release development
 - fix(SpecCheck): manual-strip nested-case state, esac) and esac in $() (#1699)
