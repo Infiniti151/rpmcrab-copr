@@ -7,7 +7,7 @@
 %global         tag           v%{version}
 
 Name:           rpmcrab
-Version:        0.4.7
+Version:        0.4.8
 Release:        1%{?dist}
 Summary:        Drop-in replacement for rpmlint, rewritten in Rust
 License:        GPL-2.0-or-later AND LGPL-2.0-or-later AND MPL-2.0 AND MIT AND MIT-0 AND BSD-3-Clause AND BSD-2-Clause AND BSL-1.0 AND bzip2-1.0.6 AND Unicode-3.0 AND Unicode-DFS-2016 AND Zlib
@@ -79,6 +79,19 @@ install -Dpm0644 crates/%{name}/completions/%{name}.fish \
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Thu Dec 24 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.8-1
+- chore(release): bump to 0.4.8 for post-release development
+- ci: adopt shared-ci-actions v1.4.0
+- ci: bump shared-ci-actions pins to v1.4.2
+- ci: adopt shared-ci-actions v2.0.0
+- ci: fold python drift jobs and the description-coverage leg
+- ci: adopt shared-ci pre-v3.0.0 main, CodeQL docs gate, constrained mutants
+- build(deps): bump zip from 9.9.0 to 9.10.0 in the cargo-minor-patch group
+- build(deps): bump unicode_names2 from 1.3.0 to 4.0.0
+- chore(deps): refresh Cargo.lock
+- ci: adopt shared-ci v3.1.0 with mutants rotation
+- ... (see upstream for full release notes)
+
 * Sat Dec 19 2026 Infiniti151 <43163551+Infiniti151@users.noreply.github.com> - 0.4.7-1
 - chore(release): bump to 0.4.7 for post-release development
 - fix(config): appended suppressions carry named exits
